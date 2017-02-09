@@ -1,0 +1,1 @@
+* Visit the [MAMP website](https://www.mamp.info/en/mamp-pro/)
