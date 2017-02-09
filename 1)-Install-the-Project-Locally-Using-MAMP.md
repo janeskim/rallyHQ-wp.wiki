@@ -17,3 +17,9 @@
 * Click on the Users tab at the top. You'll need a user called root - you might see one already, but if you don't, go ahead and make one. You'll need the password to be root as well. [PRO TIP FOR ADVANCED USERS: If you want to run this as another database user, or if you want to use a different password for the root user, you'll need to edit the values in wp-config.php and then add it to your gitignore. Amanda Lee can show you how to do this.]
 
 * Click on the Databases tab at the top. You'll need a database called rallyhq. [PRO TIP FOR ADVANCED USERS: If you want to name this database something else, you'll need to edit the values in wp-config.php and then add it to your gitignore. Amanda Lee can show you how to do this.]
+
+## Complete the local install
+
+* Go back to your webstart page, and then delete everything in the address bar after localhost:8000 [or whatever number it gives you there]. You should see a WordPress logo and a language selection. http://imgur.com/a/6h5uE Select the language. 
+
+* Give your site a title [RallyHQ], pick a username and password, and enter your email address. Then click Install WordPress. After that, you'll be taken directly to the WP dashboard. 
