@@ -1,6 +1,6 @@
 ## Get everything you need
 
-* Visit the [MAMP website](https://www.mamp.info/en/mamp-pro/)and download MAMP. Follow the install instructions and start it up. 
+* Visit the [MAMP website](https://www.mamp.info/en/mamp-pro/) and download MAMP. Follow the install instructions and start it up. 
 
 * Clone the repo into whatever directory you like to work in on your personal machine. 
 
