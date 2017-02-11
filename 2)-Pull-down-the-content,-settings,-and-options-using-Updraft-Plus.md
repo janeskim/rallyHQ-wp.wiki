@@ -2,10 +2,9 @@
 
 * In the WP dash, click on "Plugins" and then find Updraft Plus. Click "Activate" below it.
 
-* When it's active, click on "Existing Backups" http://imgur.com/a/fF1QO. Then click on "Upload backup files". 
+* When it's active, click on "Existing Backups" http://imgur.com/a/fF1QO In the list of backups below, select the most recent one, and click the big blue "Restore" button. 
 
-* You'll see a little drag-and-drop uploader UI open up. Look in the backups folder of the repo, and find the five most recent backups. They'll be appended with -db.zip, -uploads.zip, -plugins.zip, -themes.zip, and -others.zip. Drag those into the uploader, and then after they're done, you'll see them populate in the list of available backups: http://imgur.com/a/eBOa3
+* Restoring will take a few minutes. At this point you'll be kicked out of the WP dashboard, because all the database tables will have been dropped and reimported, which means your user account doesn't exist anymore. 
 
-* Once they populate, click "Restore". This might take a few minutes. 
+* Navigate back to the login page - localhost:xxxx/wp-login.php. Log in using our shared developer account [username: developer; password: P0O*Md(x%)US1#yQo3hE#J#a]. 
 
-* username: developer; password: P0O*Md(x%)US1#yQo3hE#J#a
